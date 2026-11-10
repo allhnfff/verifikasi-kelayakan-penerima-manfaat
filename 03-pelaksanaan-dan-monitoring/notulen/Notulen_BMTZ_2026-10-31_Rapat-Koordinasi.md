@@ -7,7 +7,7 @@
 | Keterangan | Informasi |
 | --- | --- |
 | Rapat | Evaluasi kebutuhan sistem (requirement), penyesuaian modul, prioritisasi fitur, dan koordinasi lintas semester proyek BMTZ |
-| Tanggal | Akhir Oktober 2026 (Periode berjalan sesuai pembahasan rapat) |
+| Tanggal | 31 Oktober 2026 (Periode berjalan sesuai pembahasan rapat) |
 | Pukul | Malam hari (Durasi rekaman: 53 menit 46 detik) |
 | Tempat | Daring melalui Zoom Meeting |
 | Notulis | Rahmawati (Rahma) / Tim Project Manager |
