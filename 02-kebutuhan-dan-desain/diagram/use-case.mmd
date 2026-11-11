@@ -1,0 +1,41 @@
+%% Use case diagram. Mermaid tidak punya notasi use case asli; digambar dengan flowchart.
+%% STATUS: DRAF. UC-05 putus-putus karena tidak ada di notulen (kandidat change request CR-01).
+flowchart LR
+  A1(["Petugas pendataan"])
+  A2(["Pihak berwenang BMTZ"])
+  A3(["Admin"])
+  X1(["Sistem Penyaluran Bantuan"])
+  X2(["Sistem Pelaporan Publik"])
+
+  subgraph S["Sistem Pendataan dan Verifikasi Penerima Manfaat"]
+    UC1(["UC-01 Mendata pemohon"])
+    UC2(["UC-02 Mengunggah dokumen pendukung"])
+    UC3(["UC-03 Mengisi hasil asesmen"])
+    UC4(["UC-04 Menetapkan kelayakan, kategori, asnaf"])
+    UC5(["UC-05 Memeriksa penerimaan berulang"])
+    UC6(["UC-06 Mencatat nominal dan tujuan penyaluran"])
+    UC7(["UC-07 Mengunggah bukti penerimaan"])
+    UC8(["UC-08 Mencari dan merekap penerima"])
+    UC9(["UC-09 Login"])
+    UC10(["UC-10 Mengelola akun dan peran"])
+    UC11(["UC-11 Melihat log akses"])
+    UC12(["UC-12 Mengambil daftar penerima layak"])
+    UC13(["UC-13 Mengambil rekap penerima"])
+  end
+
+  A1 --- UC1
+  A1 --- UC2
+  A1 --- UC3
+  A1 --- UC6
+  A1 --- UC7
+  A1 --- UC8
+  A1 --- UC9
+  A2 --- UC4
+  A2 --- UC8
+  A2 --- UC9
+  A3 --- UC10
+  A3 --- UC11
+  A3 --- UC9
+  UC4 -. "include" .-> UC5
+  X1 --- UC12
+  X2 --- UC13

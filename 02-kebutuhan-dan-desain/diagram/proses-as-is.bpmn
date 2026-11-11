@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- DRAF model BPMN 2.0 proses AS-IS pendataan dan verifikasi penerima manfaat, Baitulmal Tazkia.
+     SUMBER: Notulen 23 Okt 2026 (versi revisi). Nama peran, urutan, dan jalur pengecualian masih DUGAAN
+     sampai divalidasi pemilik proses lewat wawancara PIC. ID task (T-xx) dipakai di RTM SRS dan tidak boleh diganti.
+     Buka di https://demo.bpmn.io (File > Open). -->
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_AsIs" targetNamespace="http://baitulmal-tazkia/bpmn/as-is">
+  <bpmn:collaboration id="Collab_AsIs">
+    <bpmn:participant id="P_Pemohon" name="Pemohon / penerima" processRef="Proc_Pemohon"/>
+    <bpmn:participant id="P_BMTZ" name="Baitulmal Tazkia" processRef="Proc_BMTZ"/>
+    <bpmn:messageFlow id="MF_1" name="Formulir dan dokumen" sourceRef="T-01" targetRef="T-02"/>
+    <bpmn:messageFlow id="MF_2" name="Bantuan" sourceRef="T-05" targetRef="E_Tunggu"/>
+    <bpmn:messageFlow id="MF_3" name="Kuitansi" sourceRef="T-06" targetRef="T-07"/>
+  </bpmn:collaboration>
+  <bpmn:process id="Proc_Pemohon" isExecutable="false">
+    <bpmn:startEvent id="S_P" name="Pemohon membutuhkan bantuan"><bpmn:outgoing>SF_P1</bpmn:outgoing></bpmn:startEvent>
+    <bpmn:task id="T-01" name="T-01 Mengisi formulir dan melampirkan dokumen"><bpmn:incoming>SF_P1</bpmn:incoming><bpmn:outgoing>SF_P2</bpmn:outgoing><bpmn:documentation>Tetap manual (formulir kertas). Sumber: N-01, N-05, N-06.</bpmn:documentation></bpmn:task>
+    <bpmn:intermediateCatchEvent id="E_Tunggu" name="Menunggu keputusan dan bantuan"><bpmn:incoming>SF_P2</bpmn:incoming><bpmn:outgoing>SF_P3</bpmn:outgoing><bpmn:messageEventDefinition id="MED_1"/></bpmn:intermediateCatchEvent>
+    <bpmn:task id="T-06" name="T-06 Menerima bantuan dan menandatangani kuitansi fisik"><bpmn:incoming>SF_P3</bpmn:incoming><bpmn:outgoing>SF_P4</bpmn:outgoing><bpmn:documentation>Tetap manual. Sumber: N-12.</bpmn:documentation></bpmn:task>
+    <bpmn:endEvent id="End_P" name="Bantuan diterima"><bpmn:incoming>SF_P4</bpmn:incoming></bpmn:endEvent>
+    <bpmn:sequenceFlow id="SF_P1" sourceRef="S_P" targetRef="T-01"/>
+    <bpmn:sequenceFlow id="SF_P2" sourceRef="T-01" targetRef="E_Tunggu"/>
+    <bpmn:sequenceFlow id="SF_P3" sourceRef="E_Tunggu" targetRef="T-06"/>
+    <bpmn:sequenceFlow id="SF_P4" sourceRef="T-06" targetRef="End_P"/>
+  </bpmn:process>
+  <bpmn:process id="Proc_BMTZ" isExecutable="false">
+    <bpmn:laneSet id="LaneSet_1">
+      <bpmn:lane id="L_Petugas" name="Petugas BMTZ (nama peran belum dikonfirmasi)"><bpmn:flowNodeRef>S_B</bpmn:flowNodeRef><bpmn:flowNodeRef>T-02</bpmn:flowNodeRef><bpmn:flowNodeRef>GW1</bpmn:flowNodeRef><bpmn:flowNodeRef>End_Kembali</bpmn:flowNodeRef><bpmn:flowNodeRef>T-03</bpmn:flowNodeRef><bpmn:flowNodeRef>T-05</bpmn:flowNodeRef><bpmn:flowNodeRef>T-07</bpmn:flowNodeRef><bpmn:flowNodeRef>T-08</bpmn:flowNodeRef><bpmn:flowNodeRef>End_B</bpmn:flowNodeRef></bpmn:lane>
+      <bpmn:lane id="L_Berwenang" name="Pihak berwenang BMTZ (belum dikonfirmasi)"><bpmn:flowNodeRef>T-04</bpmn:flowNodeRef><bpmn:flowNodeRef>GW2</bpmn:flowNodeRef><bpmn:flowNodeRef>End_Tidak</bpmn:flowNodeRef></bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="S_B" name="Formulir dan dokumen diterima"><bpmn:outgoing>SF_B1</bpmn:outgoing><bpmn:messageEventDefinition id="MED_2"/></bpmn:startEvent>
+    <bpmn:task id="T-02" name="T-02 Memeriksa kelengkapan dokumen"><bpmn:incoming>SF_B1</bpmn:incoming><bpmn:outgoing>SF_B2</bpmn:outgoing><bpmn:documentation>Didukung aplikasi (daftar dokumen dan penanda kelengkapan). Sumber: N-05, N-07.</bpmn:documentation></bpmn:task>
+    <bpmn:exclusiveGateway id="GW1" name="Dokumen lengkap?"><bpmn:incoming>SF_B2</bpmn:incoming><bpmn:outgoing>SF_B3</bpmn:outgoing><bpmn:outgoing>SF_B3n</bpmn:outgoing><bpmn:documentation>DUGAAN: jalur pengecualian dokumen tidak lengkap belum disebut di notulen; dikonfirmasi lewat wawancara.</bpmn:documentation></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="End_Kembali" name="Berkas dikembalikan (dugaan)"><bpmn:incoming>SF_B3n</bpmn:incoming></bpmn:endEvent>
+    <bpmn:task id="T-03" name="T-03 Melakukan asesmen kondisi pemohon"><bpmn:incoming>SF_B3</bpmn:incoming><bpmn:outgoing>SF_B4</bpmn:outgoing><bpmn:documentation>Didukung aplikasi untuk pencatatan hasil saja; penilaian tetap manusia. Sumber: N-08.</bpmn:documentation></bpmn:task>
+    <bpmn:task id="T-04" name="T-04 Menetapkan kelayakan, kategori, dan asnaf"><bpmn:incoming>SF_B4</bpmn:incoming><bpmn:outgoing>SF_B5</bpmn:outgoing><bpmn:documentation>Keputusan tetap oleh BMTZ; aplikasi hanya mencatat. Sumber: N-09, N-10.</bpmn:documentation></bpmn:task>
+    <bpmn:exclusiveGateway id="GW2" name="Layak?"><bpmn:incoming>SF_B5</bpmn:incoming><bpmn:outgoing>SF_B6</bpmn:outgoing><bpmn:outgoing>SF_B7</bpmn:outgoing></bpmn:exclusiveGateway>
+    <bpmn:endEvent id="End_Tidak" name="Selesai (tidak layak)"><bpmn:incoming>SF_B6</bpmn:incoming></bpmn:endEvent>
+    <bpmn:task id="T-05" name="T-05 Mencatat nominal dan tujuan penyaluran"><bpmn:incoming>SF_B7</bpmn:incoming><bpmn:outgoing>SF_B8</bpmn:outgoing><bpmn:documentation>Didukung aplikasi; batas dengan kelompok Penyaluran belum dikonfirmasi. Sumber: N-11.</bpmn:documentation></bpmn:task>
+    <bpmn:task id="T-07" name="T-07 Mendokumentasikan kuitansi bertanda tangan"><bpmn:incoming>SF_B8</bpmn:incoming><bpmn:outgoing>SF_B9</bpmn:outgoing><bpmn:documentation>Didukung aplikasi (unggah foto atau salinan). Sumber: N-12.</bpmn:documentation></bpmn:task>
+    <bpmn:task id="T-08" name="T-08 Merekap penerima untuk laporan"><bpmn:incoming>SF_B9</bpmn:incoming><bpmn:outgoing>SF_B10</bpmn:outgoing><bpmn:documentation>Didukung aplikasi. Sumber: N-14, N-15.</bpmn:documentation></bpmn:task>
+    <bpmn:endEvent id="End_B" name="Rekap tersedia"><bpmn:incoming>SF_B10</bpmn:incoming></bpmn:endEvent>
+    <bpmn:sequenceFlow id="SF_B1" sourceRef="S_B" targetRef="T-02"/>
+    <bpmn:sequenceFlow id="SF_B2" sourceRef="T-02" targetRef="GW1"/>
+    <bpmn:sequenceFlow id="SF_B3" name="Ya" sourceRef="GW1" targetRef="T-03"/>
+    <bpmn:sequenceFlow id="SF_B3n" name="Tidak" sourceRef="GW1" targetRef="End_Kembali"/>
+    <bpmn:sequenceFlow id="SF_B4" sourceRef="T-03" targetRef="T-04"/>
+    <bpmn:sequenceFlow id="SF_B5" sourceRef="T-04" targetRef="GW2"/>
+    <bpmn:sequenceFlow id="SF_B6" name="Tidak" sourceRef="GW2" targetRef="End_Tidak"/>
+    <bpmn:sequenceFlow id="SF_B7" name="Ya" sourceRef="GW2" targetRef="T-05"/>
+    <bpmn:sequenceFlow id="SF_B8" sourceRef="T-05" targetRef="T-07"/>
+    <bpmn:sequenceFlow id="SF_B9" sourceRef="T-07" targetRef="T-08"/>
+    <bpmn:sequenceFlow id="SF_B10" sourceRef="T-08" targetRef="End_B"/>
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="Diagram_AsIs"><bpmndi:BPMNPlane id="Plane_AsIs" bpmnElement="Collab_AsIs">
+        <bpmndi:BPMNShape id="P_Pemohon_di" bpmnElement="P_Pemohon" isHorizontal="true"><dc:Bounds x="160" y="40" width="1340" height="140"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="P_BMTZ_di" bpmnElement="P_BMTZ" isHorizontal="true"><dc:Bounds x="160" y="230" width="1340" height="360"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="L_Petugas_di" bpmnElement="L_Petugas" isHorizontal="true"><dc:Bounds x="190" y="230" width="1310" height="210"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="L_Berwenang_di" bpmnElement="L_Berwenang" isHorizontal="true"><dc:Bounds x="190" y="440" width="1310" height="150"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="S_P_di" bpmnElement="S_P"><dc:Bounds x="240" y="92" width="36" height="36"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="T-01_di" bpmnElement="T-01"><dc:Bounds x="320" y="70" width="100" height="80"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="E_Tunggu_di" bpmnElement="E_Tunggu"><dc:Bounds x="907" y="92" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="850" y="50" width="150" height="28"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="T-06_di" bpmnElement="T-06"><dc:Bounds x="1000" y="70" width="130" height="80"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="End_P_di" bpmnElement="End_P"><dc:Bounds x="1180" y="92" width="36" height="36"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="S_B_di" bpmnElement="S_B"><dc:Bounds x="240" y="317" width="36" height="36"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="T-02_di" bpmnElement="T-02"><dc:Bounds x="320" y="295" width="100" height="80"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="GW1_di" bpmnElement="GW1" isMarkerVisible="true"><dc:Bounds x="480" y="310" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="440" y="272" width="130" height="28"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="End_Kembali_di" bpmnElement="End_Kembali"><dc:Bounds x="487" y="400" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="526" y="402" width="120" height="30"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="T-03_di" bpmnElement="T-03"><dc:Bounds x="580" y="295" width="100" height="80"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="T-05_di" bpmnElement="T-05"><dc:Bounds x="875" y="295" width="100" height="80"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="T-07_di" bpmnElement="T-07"><dc:Bounds x="1000" y="295" width="130" height="80"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="T-08_di" bpmnElement="T-08"><dc:Bounds x="1150" y="295" width="100" height="80"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="End_B_di" bpmnElement="End_B"><dc:Bounds x="1290" y="317" width="36" height="36"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="T-04_di" bpmnElement="T-04"><dc:Bounds x="740" y="475" width="100" height="80"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="GW2_di" bpmnElement="GW2" isMarkerVisible="true"><dc:Bounds x="900" y="490" width="50" height="50"/></bpmndi:BPMNShape>
+    <bpmndi:BPMNShape id="End_Tidak_di" bpmnElement="End_Tidak"><dc:Bounds x="1000" y="497" width="36" height="36"/></bpmndi:BPMNShape>
+        <bpmndi:BPMNEdge id="SF_P1_di" bpmnElement="SF_P1"><di:waypoint x="276" y="110"/><di:waypoint x="320" y="110"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="SF_P2_di" bpmnElement="SF_P2"><di:waypoint x="420" y="110"/><di:waypoint x="907" y="110"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="SF_P3_di" bpmnElement="SF_P3"><di:waypoint x="943" y="110"/><di:waypoint x="1000" y="110"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="SF_P4_di" bpmnElement="SF_P4"><di:waypoint x="1130" y="110"/><di:waypoint x="1180" y="110"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="SF_B1_di" bpmnElement="SF_B1"><di:waypoint x="276" y="335"/><di:waypoint x="320" y="335"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="SF_B2_di" bpmnElement="SF_B2"><di:waypoint x="420" y="335"/><di:waypoint x="480" y="335"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="SF_B3_di" bpmnElement="SF_B3"><di:waypoint x="530" y="335"/><di:waypoint x="580" y="335"/><bpmndi:BPMNLabel><dc:Bounds x="545" y="317" width="24" height="14"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="SF_B3n_di" bpmnElement="SF_B3n"><di:waypoint x="505" y="360"/><di:waypoint x="505" y="400"/><bpmndi:BPMNLabel><dc:Bounds x="515" y="370" width="24" height="14"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="SF_B4_di" bpmnElement="SF_B4"><di:waypoint x="680" y="335"/><di:waypoint x="790" y="335"/><di:waypoint x="790" y="475"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="SF_B5_di" bpmnElement="SF_B5"><di:waypoint x="840" y="515"/><di:waypoint x="900" y="515"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="SF_B6_di" bpmnElement="SF_B6"><di:waypoint x="950" y="515"/><di:waypoint x="1000" y="515"/><bpmndi:BPMNLabel><dc:Bounds x="965" y="497" width="24" height="14"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="SF_B7_di" bpmnElement="SF_B7"><di:waypoint x="925" y="490"/><di:waypoint x="925" y="375"/><bpmndi:BPMNLabel><dc:Bounds x="930" y="440" width="24" height="14"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="SF_B8_di" bpmnElement="SF_B8"><di:waypoint x="975" y="335"/><di:waypoint x="1000" y="335"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="SF_B9_di" bpmnElement="SF_B9"><di:waypoint x="1130" y="335"/><di:waypoint x="1150" y="335"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="SF_B10_di" bpmnElement="SF_B10"><di:waypoint x="1250" y="335"/><di:waypoint x="1290" y="335"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="MF_1_di" bpmnElement="MF_1"><di:waypoint x="370" y="150"/><di:waypoint x="370" y="295"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="MF_2_di" bpmnElement="MF_2"><di:waypoint x="925" y="295"/><di:waypoint x="925" y="128"/></bpmndi:BPMNEdge>
+    <bpmndi:BPMNEdge id="MF_3_di" bpmnElement="MF_3"><di:waypoint x="1065" y="150"/><di:waypoint x="1065" y="295"/></bpmndi:BPMNEdge>
+  </bpmndi:BPMNPlane></bpmndi:BPMNDiagram>
+</bpmn:definitions>

@@ -1,0 +1,35 @@
+flowchart TD
+  classDef alt fill:#fdebd0,stroke:#d68910
+  classDef gag fill:#fadbd8,stroke:#c0392b
+  S([Mulai])
+  U1["1. Buka catatan"]
+  U2["2. Pilih berkas"]
+  U3["3. Unggah"]
+  E([Selesai])
+  S --> U1
+  U1 --> U2
+  U2 --> U3
+  U3 --> E
+  A1["A1 Kuitansi baru difoto belakangan"]:::alt
+  U1 -. "jika" .-> A1
+  A1_0["Menyusul"]:::alt
+  A1 --> A1_0
+  A1_x(["Berkas diunggah di lain waktu"]):::alt
+  A1_0 --> A1_x
+  A2["A2 Foto kurang jelas"]:::alt
+  U3 -. "jika" .-> A2
+  A2_0["Ganti berkas"]:::alt
+  A2 --> A2_0
+  A2_x(["Berkas baru tertaut"]):::alt
+  A2_0 --> A2_x
+  G1["G1 Format bukan gambar atau PDF"]:::gag
+  U3 -. "jika" .-> G1
+  G1_0["Berkas ditolak"]:::gag
+  G1 --> G1_0
+  G1_0 --> U2
+  G2["G2 Catatan bantuan belum ada"]:::gag
+  U1 -. "jika" .-> G2
+  G2_0["Catat dulu"]:::gag
+  G2 --> G2_0
+  G2_x(["Petugas mencatat bantuan (UC-06)"]):::gag
+  G2_0 --> G2_x

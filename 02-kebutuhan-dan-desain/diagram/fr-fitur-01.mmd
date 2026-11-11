@@ -1,0 +1,9 @@
+flowchart LR
+  A(["Mulai"]) --> B["Pilih Pemohon baru"]
+  B --> C["Pilih jenis pemohon"]
+  C --> D["Isi data pemohon"]
+  D --> E{"Kolom wajib lengkap dan valid?"}
+  E -- "Tidak" --> F["Tampilkan pesan kolom yang salah"]
+  F --> D
+  E -- "Ya" --> G["Simpan, status Diajukan"]
+  G --> H(["Selesai"])

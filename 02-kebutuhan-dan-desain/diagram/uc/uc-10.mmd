@@ -1,0 +1,35 @@
+flowchart TD
+  classDef alt fill:#fdebd0,stroke:#d68910
+  classDef gag fill:#fadbd8,stroke:#c0392b
+  S([Mulai])
+  U1["1. Buka Kelola akun"]
+  U2["2. Isi akun baru"]
+  U3["3. Buat akun"]
+  E([Selesai])
+  S --> U1
+  U1 --> U2
+  U2 --> U3
+  U3 --> E
+  A1["A1 Mengubah peran atau menonaktifkan akun"]:::alt
+  U1 -. "jika" .-> A1
+  A1_0["Ubah atau nonaktifkan"]:::alt
+  A1 --> A1_0
+  A1_x(["Perubahan tersimpan"]):::alt
+  A1_0 --> A1_x
+  A2["A2 Mengatur ulang kata sandi"]:::alt
+  U1 -. "jika" .-> A2
+  A2_0["Atur ulang sandi"]:::alt
+  A2 --> A2_0
+  A2_x(["Pengguna masuk dengan kata sandi baru"]):::alt
+  A2_0 --> A2_x
+  G1["G1 Nama pengguna dipakai atau isian tidak valid"]:::gag
+  U3 -. "jika" .-> G1
+  G1_0["Pesan galat"]:::gag
+  G1 --> G1_0
+  G1_0 --> U2
+  G2["G2 Pengguna non-Admin membuka menu"]:::gag
+  U1 -. "jika" .-> G2
+  G2_0["Akses ditolak"]:::gag
+  G2 --> G2_0
+  G2_x(["Tidak ada perubahan"]):::gag
+  G2_0 --> G2_x
