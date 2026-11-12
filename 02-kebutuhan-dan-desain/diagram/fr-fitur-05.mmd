@@ -1,0 +1,9 @@
+flowchart LR
+  A(["Mulai"]) --> B["Isi kata kunci dan filter"]
+  B --> C{"Periode valid?"}
+  C -- "Tidak" --> D["Tampilkan pesan"]
+  D --> B
+  C -- "Ya" --> E["Tampilkan daftar sesuai hak akses"]
+  E --> F["Buka rekap"]
+  F --> G["Tampilkan jumlah dan total nominal"]
+  G --> H(["Selesai"])

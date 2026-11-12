@@ -1,0 +1,32 @@
+%% Alur USULAN (to-be) pendataan dan verifikasi penerima manfaat.
+%% STATUS: DRAF. Urutan, pelaksana, dan aturan keputusan SAMA dengan as-is (aturan workbook 7.1 dan 8.3).
+%% Yang berubah hanya media kerja: formulir kertas menjadi layar isian, berkas fisik menjadi unggahan.
+%% Pemeriksaan penerimaan berulang TIDAK ada di notulen, jadi digambar putus-putus (kandidat change request CR-01).
+flowchart TD
+  subgraph L1["Petugas BMTZ"]
+    T01["T-01 Mengisi data pemohon di aplikasi dan mengunggah KTP, SKTM, atau proposal PDF"]
+    T02["T-02 Memeriksa kelengkapan dokumen"]
+    T03["T-03 Mencatat hasil asesmen di aplikasi"]
+    T05["T-05 Mencatat nominal dan tujuan penyaluran"]
+    T07["T-07 Mengunggah foto kuitansi bertanda tangan"]
+  end
+
+  subgraph L2["Pihak berwenang BMTZ"]
+    T04{"T-04 Layak? Tetapkan kategori dan asnaf"}
+  end
+
+  subgraph L3["Sistem"]
+    CR["CR-01 Penanda kemungkinan penerimaan berulang"]
+    T08["T-08 Rekap penerima per kategori dan periode"]
+    API["Layanan data lewat API untuk proyek hilir"]
+  end
+
+  T01 --> T02 --> T03 --> T04
+  T03 -.-> CR -.-> T04
+  T04 -- "Ya" --> T05 --> T07 --> T08
+  T04 -- "Tidak" --> Z["Selesai (tidak layak)"]
+  T04 --> API
+  T08 --> API
+
+  classDef usulan stroke-dasharray: 5 5
+  class CR usulan

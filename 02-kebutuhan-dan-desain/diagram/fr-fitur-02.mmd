@@ -1,0 +1,9 @@
+flowchart LR
+  A(["Mulai"]) --> B["Buka data pemohon"]
+  B --> C["Pilih jenis dokumen dan berkas"]
+  C --> D{"Jenis dan ukuran diizinkan?"}
+  D -- "Tidak" --> E["Tampilkan pesan penolakan"]
+  E --> C
+  D -- "Ya" --> F["Simpan dan tautkan ke pemohon"]
+  F --> G["Perbarui kelengkapan dokumen"]
+  G --> H(["Selesai"])

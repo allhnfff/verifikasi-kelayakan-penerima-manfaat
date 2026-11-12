@@ -1,0 +1,30 @@
+flowchart TD
+  classDef alt fill:#fdebd0,stroke:#d68910
+  classDef gag fill:#fadbd8,stroke:#c0392b
+  S([Mulai])
+  U1["1. Buka daftar"]
+  U2["2. Cari dan filter"]
+  U3["3. Lihat hasil"]
+  U4["4. Buka rekap"]
+  E([Selesai])
+  S --> U1
+  U1 --> U2
+  U2 --> U3
+  U3 --> U4
+  U4 --> E
+  A1["A1 Pengguna meminta unduhan laporan"]:::alt
+  U4 -. "jika" .-> A1
+  A1_0["Unduh"]:::alt
+  A1 --> A1_0
+  A1_x(["Laporan terunduh"]):::alt
+  A1_0 --> A1_x
+  G1["G1 Tidak ada data yang sesuai"]:::gag
+  U2 -. "jika" .-> G1
+  G1_0["Tidak ada data"]:::gag
+  G1 --> G1_0
+  G1_0 --> U2
+  G2["G2 Tanggal akhir lebih awal dari tanggal awal"]:::gag
+  U4 -. "jika" .-> G2
+  G2_0["Periode salah"]:::gag
+  G2 --> G2_0
+  G2_0 --> U4

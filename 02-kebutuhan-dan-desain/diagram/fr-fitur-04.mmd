@@ -1,0 +1,9 @@
+flowchart LR
+  A(["Mulai"]) --> B["Buka antrean Diasesmen"]
+  B --> C["Tinjau data, dokumen, asesmen"]
+  C --> D{"Putusan"}
+  D -- "Layak" --> E["Isi alasan, kategori, asnaf"]
+  D -- "Tidak layak" --> F["Isi alasan"]
+  E --> G["Simpan keputusan"]
+  F --> G
+  G --> H(["Status Layak atau Tidak layak"])

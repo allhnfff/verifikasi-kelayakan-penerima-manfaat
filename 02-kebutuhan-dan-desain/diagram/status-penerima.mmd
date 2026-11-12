@@ -1,0 +1,11 @@
+%% Status pemohon sepanjang proses.
+%% STATUS: DRAF. Notulen menyebut "status verifikasi" tanpa daftar nilai; daftar final ditanyakan ke BMTZ.
+stateDiagram-v2
+  [*] --> Diajukan
+  Diajukan --> DokumenLengkap: Petugas memeriksa kelengkapan
+  DokumenLengkap --> Diasesmen: Hasil asesmen dicatat
+  Diasesmen --> Layak: Pihak berwenang menetapkan layak
+  Diasesmen --> TidakLayak: Pihak berwenang menetapkan tidak layak
+  Layak --> Disalurkan: Nominal dan tujuan dicatat
+  Disalurkan --> [*]
+  TidakLayak --> [*]

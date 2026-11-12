@@ -1,0 +1,31 @@
+flowchart TD
+  classDef alt fill:#fdebd0,stroke:#d68910
+  classDef gag fill:#fadbd8,stroke:#c0392b
+  S([Mulai])
+  U1["1. Masuk antrean"]
+  U2["2. Bandingkan"]
+  U3["3. Beri penanda"]
+  U4["4. Tinjau"]
+  E([Selesai])
+  S --> U1
+  U1 --> U2
+  U2 --> U3
+  U3 --> U4
+  U4 --> E
+  A1["A1 Tidak ada yang mirip"]:::alt
+  U2 -. "jika" .-> A1
+  A1_0["Tanpa penanda"]:::alt
+  A1 --> A1_0
+  A1_x(["Pihak berwenang memutuskan seperti biasa"]):::alt
+  A1_0 --> A1_x
+  A2["A2 Pihak berwenang menilai bukan orang yang sama"]:::alt
+  U4 -. "jika" .-> A2
+  A2_0["Bukan duplikasi"]:::alt
+  A2 --> A2_0
+  A2_x(["Penanda dilepas dan alasan tercatat"]):::alt
+  A2_0 --> A2_x
+  G1["G1 Pemeriksaan gagal karena gangguan"]:::gag
+  U2 -. "jika" .-> G1
+  G1_0["Pemeriksaan belum selesai"]:::gag
+  G1 --> G1_0
+  G1_0 --> U4
