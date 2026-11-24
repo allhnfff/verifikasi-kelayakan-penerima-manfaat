@@ -1,34 +1,81 @@
-# Sistem Pendataan dan Verifikasi Penerima Manfaat BMTZ
+# Sistem Pendataan dan Verifikasi Penerima Manfaat · Baitulmal Tazkia (BMTZ)
 
-Repositori dokumentasi proyek sistem pendataan dan verifikasi penerima manfaat untuk BMTZ. Sistem ini membantu pencatatan data penerima manfaat, dokumen pendukung, hasil asesmen, status verifikasi, penyaluran bantuan, dan pelaporan.
+Repositori dokumentasi resmi proyek sistem pendataan dan verifikasi penerima manfaat untuk Baitulmal Tazkia (BMTZ) — **Proyek 8 (Kelompok 7)**.
 
-## Struktur Folder
+Sistem ini dikembangkan untuk mendigitalkan pencatatan data calon penerima manfaat, pengelolaan dokumen pendukung, perekaman hasil asesmen lapangan, penetapan kelayakan/asnaf, pencatatan nominal bantuan, dokumentasi kuitansi penyaluran, serta pelaporan dan rekapitulasi data secara terintegrasi.
 
-| Folder | Isi |
-| --- | --- |
-| `01-inisiasi-dan-perencanaan` | Dokumen awal dan perencanaan proyek |
-| `02-kebutuhan-dan-desain` | Kebutuhan sistem (SRS/FR), mockup, dan rancangan |
-| `03-pelaksanaan-dan-monitoring` | Pelaksanaan proyek dan notulen rapat |
-| `04-pengujian-dan-penerimaan` | Pengujian dan penerimaan sistem |
-| `05-go-live-dan-serah-terima` | Peluncuran dan serah terima ke BMTZ |
+---
 
-## Notulen Rapat
+## Ringkasan Proyek & Penilaian
 
-| Tanggal | Rapat |
-| --- | --- |
-| 23 Oktober 2026 | [Kebutuhan pendataan dan verifikasi penerima manfaat](03-pelaksanaan-dan-monitoring/notulen/Notulen_BMTZ_2026-10-23.md) |
-| 31 Oktober 2026 | [Koordinasi: evaluasi kebutuhan dan prioritas fitur](03-pelaksanaan-dan-monitoring/notulen/Notulen_BMTZ_2026-10-31_Rapat-Koordinasi.md) |
+- **Proyek**: Proyek 8 — Pendataan dan Verifikasi Penerima Manfaat (Modul Penyaluran dan Donatur)
+- **Kelompok**: 7
+- **Standar Dokumentasi**: ISO/IEC/IEEE 29148:2018 (Systems and software engineering — Life cycle processes — Requirements engineering)
+- **Dosen Pembimbing**: Pak Andi
+- **Penanggung Jawab Dokumentasi (Technical Writer)**: Muhamad Muslim Al Hanif
 
-## Tim
+---
 
-| Nama | Peran |
-| --- | --- |
-| Rizka Sugiarto | Project Manager |
-| Tiara | Software Analyst |
-| Ican | DevOps |
-| Apiad | Developer 2 |
-| Ridho | Business Analyst |
-| Muhamad Muslim Al Hanif | Technical Writer |
-| Rizki | Quality Control |
+## Navigasi Dokumen Utama
 
-Dosen pembimbing: Pak Andi
+Seluruh artefak dokumen kebutuhan dan pengujian telah disusun terstruktur pada masing-masing tahapan:
+
+### 1. Dokumen Kebutuhan Perangkat Lunak (SRS & FR)
+Tahap kebutuhan dan spesifikasi teknis sesuai standar ISO/IEC/IEEE 29148:
+- **Software Requirements Specification (SRS v1.0)**:
+  - [Dokumen Sumber SRS (Markdown)](02-kebutuhan-dan-desain/sumber/docs/srs.md)
+  - [Dokumen SRS Format Word (.docx)](02-kebutuhan-dan-desain/output/srs.docx)
+- **Matriks Penelusuran Kebutuhan (Traceability Matrix / RTM)**:
+  - [Penelusuran FR (Markdown)](02-kebutuhan-dan-desain/sumber/docs/penelusuran-fr.md)
+  - [Penelusuran FR (.docx)](02-kebutuhan-dan-desain/output/penelusuran-fr.docx)
+- **Rincian Kebutuhan Fungsional (FR-PVPM-01 s.d. 12)**:
+  - [Daftar dan Rincian FR Lengkap (Markdown)](02-kebutuhan-dan-desain/sumber/docs/klien/fr-lengkap.md)
+  - [FR Lengkap (.docx)](02-kebutuhan-dan-desain/output/fr-lengkap.docx)
+  - [Daftar Ringkas Fitur](02-kebutuhan-dan-desain/sumber/docs/klien/daftar-fitur.md)
+- **Use Case & Wireframe**:
+  - [Use Case Lengkap (Markdown)](02-kebutuhan-dan-desain/sumber/docs/klien/uc-lengkap.md) | [Word (.docx)](02-kebutuhan-dan-desain/output/uc-lengkap.docx)
+  - [Desain UI & Wireframe (Markdown)](02-kebutuhan-dan-desain/sumber/docs/klien/ui-mockup.md) | [Word (.docx)](02-kebutuhan-dan-desain/output/ui-mockup.docx)
+  - [Diagram Alur & Arsitektur (Mermaid & Image)](02-kebutuhan-dan-desain/diagram/)
+
+### 2. Dokumen Inisiasi & Analisis Bisnis (BRS)
+- [Business Requirements Specification (BRS v1.0)](01-inisiasi-dan-perencanaan/sumber/brs.md) | [Word (.docx)](01-inisiasi-dan-perencanaan/output/brs.docx)
+- [Catatan Wawancara Narasumber BMTZ](01-inisiasi-dan-perencanaan/sumber/catatan-wawancara.md) | [Word (.docx)](01-inisiasi-dan-perencanaan/output/catatan-wawancara.docx)
+- [Pertanyaan Lanjutan PIC BMTZ](01-inisiasi-dan-perencanaan/sumber/pertanyaan-lanjutan-pic.md) | [Word (.docx)](01-inisiasi-dan-perencanaan/output/pertanyaan-lanjutan-pic.docx)
+
+### 3. Notulen Rapat & Koordinasi
+Catatan hasil rapat koordinasi dan penjaringan kebutuhan:
+- **23 Oktober 2026**: [Rapat Kebutuhan Pendataan dan Verifikasi Penerima Manfaat](03-pelaksanaan-dan-monitoring/notulen/Notulen_BMTZ_2026-10-23.md)
+- **31 Oktober 2026**: [Rapat Koordinasi: Evaluasi Kebutuhan dan Prioritas Fitur](03-pelaksanaan-dan-monitoring/notulen/Notulen_BMTZ_2026-10-31_Rapat-Koordinasi.md)
+- **10 November 2026**: [Rapat BA: Penyusunan SRS v1.0, FR-PVPM, Mockup, dan Test Scenario](03-pelaksanaan-dan-monitoring/notulen/Notulen_BA_2026-11-10_Rapat-BA.md) | [Word (.docx)](03-pelaksanaan-dan-monitoring/notulen/Notulen_Rapat_BA_2026-11-10.docx)
+
+### 4. Skenario Pengujian (Quality Control)
+Kompilasi skenario uji untuk 12 fitur utama:
+- Folder Skenario Uji: [04-pengujian-dan-penerimaan/Test-Scenario/](04-pengujian-dan-penerimaan/Test-Scenario/) (TS-PVPM-01 hingga TS-PVPM-12)
+
+---
+
+## Struktur Folder Repositori
+
+| Folder | Tahapan Proyek | Isi Utama |
+| --- | --- | --- |
+| `01-inisiasi-dan-perencanaan` | Inisiasi & Analisis Awal | Dokumen BRS, catatan wawancara, dan pendalaman PIC |
+| `02-kebutuhan-dan-desain` | Spesifikasi & Desain | Dokumen SRS (ISO 29148), 12 FR, kamus data, diagram, mockup UI |
+| `03-pelaksanaan-dan-monitoring` | Pelaksanaan & Rapat | Notulen rapat koordinasi internal dan eksternal BMTZ |
+| `04-pengujian-dan-penerimaan` | Jaminan Kualitas (QA/QC) | Skenario pengujian (Test Scenario TS-01 s.d. TS-12) |
+| `05-go-live-dan-serah-terima` | Peluncuran & Serah Terima | Rencana implementasi, user manual, dan berita acara serah terima |
+
+---
+
+## Tim Pengembang (Kelompok 7)
+
+| Nama | Peran | Tanggung Jawab Utama |
+| --- | --- | --- |
+| **Rizka Sugiarto** | Project Manager | Perencanaan jadwal, alokasi sumber daya, koordinasi tim dan narasumber |
+| **Tiara** | Software Analyst | Analisis pemodelan sistem, pemetaan proses bisnis, dan arsitektur data |
+| **Ican** | DevOps | Konfigurasi repositori, otomasi build, dan kesiapan infrastruktur |
+| **Apiad** | Developer 2 | Pengembangan modul dan integrasi teknis sistem |
+| **Ridho** | Business Analyst | Penjaringan kebutuhan pengguna dan validasi proses bisnis |
+| **Muhamad Muslim Al Hanif** | Technical Writer | Penyusunan, standarisasi, keterbacaan, dan pemeliharaan dokumentasi teknis |
+| **Rizki** | Quality Control | Perancangan skenario pengujian dan verifikasi kesesuaian fitur |
+
+**Dosen Pembimbing**: Pak Andi
