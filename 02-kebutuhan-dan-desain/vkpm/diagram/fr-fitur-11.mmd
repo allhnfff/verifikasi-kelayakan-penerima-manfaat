@@ -1,0 +1,12 @@
+flowchart TD
+  A(["Mulai"]) --> B["Admin menambah akun Google dan peran"]
+  B --> C{"Akun valid dan unik?"}
+  C -- "Tidak" --> D["Tampilkan pesan"]
+  D --> B
+  C -- "Ya" --> E["Simpan akun"]
+  E --> F["Pengguna login: akun Google dan TOTP"]
+  F --> G{"Akses data penerima?"}
+  G -- "Di luar wilayah pendamping" --> H["Tolak 403"]
+  G -- "Dalam hak akses" --> I["Tampilkan dan catat ke log akses"]
+  H --> J(["Selesai"])
+  I --> J

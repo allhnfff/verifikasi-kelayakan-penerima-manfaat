@@ -1,0 +1,14 @@
+flowchart TD
+  A(["Mulai"]) --> B["Tugas termuat di perangkat saat ada koneksi"]
+  B --> C["Pendamping mencatat hasil survei"]
+  C --> D{"Ada koneksi?"}
+  D -- "Ya" --> E["Kirim ke server"]
+  D -- "Tidak" --> F["Simpan di perangkat, tandai Menunggu dikirim"]
+  F --> G{"Koneksi pulih?"}
+  G -- "Belum" --> F
+  G -- "Ya" --> E
+  E --> H{"Berhasil dan bukan ganda?"}
+  H -- "Tidak" --> I["Tandai Gagal kirim, coba lagi"]
+  I --> E
+  H -- "Ya" --> J["Tandai Terkirim, hapus salinan di perangkat"]
+  J --> K(["Selesai"])

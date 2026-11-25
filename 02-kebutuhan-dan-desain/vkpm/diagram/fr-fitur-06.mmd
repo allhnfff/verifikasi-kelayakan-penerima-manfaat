@@ -1,0 +1,12 @@
+flowchart TD
+  A(["Mulai"]) --> B["Pilih sumber dana"]
+  B --> C{"Zakat?"}
+  C -- "Tidak" --> D["Asnaf tidak diisi"]
+  C -- "Ya" --> E["Pilih satu dari delapan asnaf dan tulis dasar"]
+  E --> F{"Asnaf dan dasar terisi?"}
+  F -- "Tidak" --> G["Tampilkan pesan"]
+  G --> E
+  F -- "Ya" --> H["Simpan penggolongan"]
+  D --> H
+  H --> I["Status menjadi Dinilai"]
+  I --> J(["Selesai"])

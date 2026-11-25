@@ -1,0 +1,11 @@
+flowchart TD
+  A(["Mulai"]) --> B{"Peran: pihak berwenang?"}
+  B -- "Tidak" --> C["Tolak 403"]
+  B -- "Ya" --> D["Tambah atau ubah kriteria"]
+  D --> E{"Kode unik dan uraian terisi?"}
+  E -- "Tidak" --> F["Tampilkan pesan"]
+  F --> D
+  E -- "Ya" --> G["Terbitkan versi baru"]
+  G --> H["Penilaian berikutnya memakai versi baru"]
+  H --> I(["Selesai"])
+  C --> I

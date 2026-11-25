@@ -1,0 +1,13 @@
+flowchart TD
+  A(["Mulai"]) --> B["Buka pemohon berstatus Menunggu penugasan"]
+  B --> C["Sistem menampilkan pendamping dengan wilayah berlaku yang mencakup pemohon"]
+  C --> D{"Ada pendamping?"}
+  D -- "Tidak" --> E["Tandai Perlu wilayah pendamping"]
+  D -- "Ya" --> F["Pilih pendamping dan tanggal kunjungan"]
+  F --> G{"Tanggal valid?"}
+  G -- "Tidak" --> H["Tampilkan pesan"]
+  H --> F
+  G -- "Ya" --> I["Simpan penugasan"]
+  I --> J["Status menjadi Ditugaskan"]
+  J --> K(["Selesai"])
+  E --> K

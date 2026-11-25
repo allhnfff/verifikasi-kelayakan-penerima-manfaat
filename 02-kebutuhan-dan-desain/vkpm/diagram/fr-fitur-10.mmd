@@ -1,0 +1,11 @@
+flowchart TD
+  A(["Mulai"]) --> B["Isi kata kunci atau filter"]
+  B --> C{"Periode valid?"}
+  C -- "Tidak" --> D["Tampilkan pesan"]
+  D --> B
+  C -- "Ya" --> E["Batasi hasil menurut peran dan wilayah"]
+  E --> F{"Ada data?"}
+  F -- "Tidak" --> G["Tampilkan: tidak ada data"]
+  F -- "Ya" --> H["Tampilkan daftar dan rekap"]
+  G --> I(["Selesai"])
+  H --> I

@@ -1,0 +1,129 @@
+%% ERD logis subsistem Verifikasi Kelayakan Penerima Manfaat (Kelompok 10).
+%% STATUS: DRAF. Skema final ditetapkan di dokumen perancangan; ERD ini TIDAK disalin ke SRS (rujukan saja).
+%% PEMOHON_SALINAN adalah salinan minimal dari Kelompok 9; hubungan antarsubsistem lewat pengenal dan API, bukan foreign key lintas subsistem.
+erDiagram
+  PEMOHON_SALINAN ||--o{ PENUGASAN_SURVEI : ditugaskan
+  PENUGASAN_SURVEI ||--o| HASIL_SURVEI : menghasilkan
+  HASIL_SURVEI ||--o{ FOTO : memiliki
+  PEMOHON_SALINAN ||--o{ PENILAIAN : dinilai
+  VERSI_KRITERIA ||--o{ KRITERIA : memuat
+  VERSI_KRITERIA ||--o{ PENILAIAN : dipakai
+  PENILAIAN ||--o{ NILAI_KRITERIA : memiliki
+  KRITERIA ||--o{ NILAI_KRITERIA : dinilai
+  PENILAIAN ||--o| PENGGOLONGAN_ASNAF : menggolongkan
+  PEMOHON_SALINAN ||--o{ KEPUTUSAN : diputuskan
+  KEPUTUSAN ||--o{ KEBERATAN : diajukan
+  PERAN ||--o{ PENGGUNA : dimiliki
+  PENGGUNA ||--o{ PENUGASAN_SURVEI : mengerjakan
+  PENGGUNA ||--o{ PENILAIAN : menilai
+  PENGGUNA ||--o{ KEPUTUSAN : memutuskan
+  PENGGUNA ||--o{ LOG_AKSES : tercatat
+  PEMOHON_SALINAN ||--o{ LOG_AKSES : diakses
+  WILAYAH ||--o{ PEMOHON_SALINAN : mencakup
+
+  PEMOHON_SALINAN {
+    string pemohon_id PK "pengenal dari Kelompok 9"
+    string nama
+    string kode_wilayah FK
+    string status_verifikasi
+  }
+  PENUGASAN_SURVEI {
+    int id PK
+    string pemohon_id FK
+    int pendamping_id FK
+    date tanggal_kunjungan
+    string status
+  }
+  HASIL_SURVEI {
+    int id PK
+    int penugasan_id FK
+    date tanggal_kunjungan
+    string orang_ditemui
+    string status_tempat_tinggal
+    string kondisi_sosial_ekonomi
+    string catatan
+    boolean izin_foto
+    boolean lengkap
+  }
+  FOTO {
+    int id PK
+    int hasil_survei_id FK
+    string berkas
+    datetime diambil
+  }
+  VERSI_KRITERIA {
+    int id PK
+    int nomor_versi
+    date berlaku_mulai
+  }
+  KRITERIA {
+    int id PK
+    int versi_id FK
+    string kode
+    string uraian
+    boolean wajib_dinilai
+  }
+  PENILAIAN {
+    int id PK
+    string pemohon_id FK
+    int versi_kriteria_id FK
+    int penilai_id FK
+    string catatan
+    datetime waktu
+  }
+  NILAI_KRITERIA {
+    int id PK
+    int penilaian_id FK
+    int kriteria_id FK
+    string hasil "memenuhi, tidak memenuhi, tidak dapat dinilai"
+  }
+  PENGGOLONGAN_ASNAF {
+    int id PK
+    int penilaian_id FK
+    string sumber_dana "zakat, infak, sedekah"
+    string asnaf "delapan golongan, bila zakat"
+    string dasar
+  }
+  KEPUTUSAN {
+    int id PK
+    string pemohon_id FK
+    string putusan "layak atau tidak layak"
+    string kategori_bantuan
+    string dasar
+    int pemutus_id FK
+    datetime waktu
+    date berlaku_mulai
+    date berlaku_sampai
+    boolean aktif
+  }
+  KEBERATAN {
+    int id PK
+    int keputusan_id FK
+    date tanggal_diterima
+    string cara_terima
+    string alasan
+    int peninjau_id FK
+    string hasil_tinjauan
+  }
+  PENGGUNA {
+    int id PK
+    string akun_google
+    int peran_id FK
+    boolean totp_aktif
+    boolean aktif
+  }
+  PERAN {
+    int id PK
+    string nama
+  }
+  LOG_AKSES {
+    int id PK
+    int pengguna_id FK
+    string pemohon_id FK
+    datetime waktu
+    string aksi
+  }
+  WILAYAH {
+    string kode PK "kode wilayah Kemendagri"
+    string nama
+  }

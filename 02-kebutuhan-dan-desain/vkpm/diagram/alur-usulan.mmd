@@ -1,0 +1,20 @@
+%% Alur USULAN (to-be). Urutan, pelaksana, dan aturan keputusan sama dengan alur sekarang; yang berubah media kerja.
+%% Garis putus-putus: menunggu konfirmasi BMTZ. T-09 hanya ada pada usulan (pertukaran data antarsubsistem).
+flowchart TD
+  A(["Pemohon terdata dari Kelompok 9"]) --> T01["T-01 Menugaskan survei menurut wilayah pendampingan"]
+  T01 --> T02["T-02 Pendamping mencatat hasil survei, foto bila diizinkan, boleh tanpa koneksi"]
+  T02 --> T03{"T-03 Lengkap?"}
+  T03 -- "Tidak" --> T02
+  T03 -- "Ya" --> T04["T-04 Menilai menurut kriteria tertulis dan menggolongkan asnaf bila zakat"]
+  T04 --> T05{"T-05 Pihak berwenang memutuskan"}
+  T05 --> T06["T-06 Keputusan disampaikan ke pemohon (tetap manual)"]
+  T06 --> K{"Keberatan?"}
+  K -- "Ya" --> T07["T-07 Meninjau keberatan"]
+  T07 --> T08
+  K -- "Tidak" --> T08["T-08 Masa berlaku dan jadwal verifikasi ulang"]
+  T08 --> T09["T-09 Status ke Kelompok 9, rekap tanpa identitas ke Kelompok 12"]
+  T09 --> Z(["Selesai"])
+  T08 -. "jatuh tempo" .-> T01
+
+  classDef pending stroke-dasharray: 5 5
+  class T07,T08 pending

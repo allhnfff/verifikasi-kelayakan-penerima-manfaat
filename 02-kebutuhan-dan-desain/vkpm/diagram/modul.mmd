@@ -1,0 +1,39 @@
+%% Peta modul subsistem Verifikasi Kelayakan Penerima Manfaat (Kelompok 10). STATUS: DRAF.
+flowchart TD
+  subgraph Pengguna["Peran pengguna (nama belum dikonfirmasi)"]
+    P1["Pendamping"]
+    P2["Petugas verifikasi"]
+    P3["Pihak berwenang BMTZ"]
+    P4["Admin"]
+  end
+
+  subgraph Sistem["Subsistem Verifikasi Kelayakan Penerima Manfaat"]
+    M1["M1 Penugasan survei"]
+    M2["M2 Hasil survei dan pencatatan luring"]
+    M3["M3 Kriteria dan penilaian"]
+    M4["M4 Keputusan dan keberatan"]
+    M5["M5 Masa berlaku, verifikasi ulang, dan rekap"]
+    M6["M6 Pengguna, peran, dan hak akses"]
+    M7["M7 Layanan data antarsubsistem"]
+  end
+
+  subgraph Lain["Subsistem lain"]
+    H0["Kelompok 9 Pendataan Penerima Manfaat"]
+    H1["Kelompok 12 Portal Transparansi Publik"]
+  end
+
+  H0 --> M1
+  P2 --> M1
+  P1 --> M2
+  P2 --> M3
+  P3 --> M4
+  P3 --> M5
+  P2 --> M5
+  P4 --> M6
+  M1 --> M2 --> M3 --> M4 --> M5
+  M6 -.-> M1
+  M6 -.-> M4
+  M5 --> M7
+  M4 --> M7
+  M7 --> H0
+  M7 --> H1

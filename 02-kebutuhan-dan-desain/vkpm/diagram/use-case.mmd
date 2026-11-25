@@ -1,0 +1,48 @@
+%% Use case diagram. Mermaid tidak punya notasi use case asli; digambar dengan flowchart. STATUS: DRAF.
+flowchart LR
+  A1(["Pendamping"])
+  A2(["Petugas verifikasi"])
+  A3(["Pihak berwenang BMTZ"])
+  A4(["Admin"])
+  X1(["Sistem Kelompok 9"])
+  X2(["Sistem Kelompok 12"])
+
+  subgraph S["Sistem Verifikasi Kelayakan Penerima Manfaat"]
+    UC1(["UC-01 Menugaskan survei"])
+    UC2(["UC-02 Mencatat hasil survei"])
+    UC3(["UC-03 Mengirim hasil survei luring"])
+    UC4(["UC-04 Mengelola kriteria"])
+    UC5(["UC-05 Menilai kelayakan"])
+    UC6(["UC-06 Menggolongkan asnaf"])
+    UC7(["UC-07 Memutuskan kelayakan"])
+    UC8(["UC-08 Mencatat dan meninjau keberatan"])
+    UC9(["UC-09 Mengelola masa berlaku dan verifikasi ulang"])
+    UC10(["UC-10 Mencari dan merekap"])
+    UC11(["UC-11 Login"])
+    UC12(["UC-12 Mengelola akun dan peran"])
+    UC13(["UC-13 Melihat catatan akses"])
+    UC14(["UC-14 Menyerahkan status dan rekap"])
+  end
+
+  A1 --- UC2
+  A1 --- UC3
+  A1 --- UC11
+  A2 --- UC1
+  A2 --- UC5
+  A2 --- UC6
+  A2 --- UC8
+  A2 --- UC10
+  A2 --- UC11
+  A3 --- UC4
+  A3 --- UC7
+  A3 --- UC8
+  A3 --- UC9
+  A3 --- UC10
+  A3 --- UC11
+  A4 --- UC12
+  A4 --- UC13
+  A4 --- UC11
+  UC9 -. "extend" .-> UC1
+  UC5 -. "include" .-> UC6
+  X1 --- UC14
+  X2 --- UC14
