@@ -13,6 +13,7 @@ Sistem ini dikembangkan untuk mendigitalkan pencatatan data calon penerima manfa
 - **Standar Dokumentasi**: ISO/IEC/IEEE 29148:2018 (Systems and software engineering — Life cycle processes — Requirements engineering)
 - **Dosen Pembimbing**: Pak Andi
 - **Penanggung Jawab Dokumentasi (Technical Writer)**: Muhamad Muslim Al Hanif
+- **Cakupan dokumen terkini**: Kelompok 10 — Verifikasi Kelayakan Penerima Manfaat (setelah Berita Acara BMT-KKS-001, 12 November 2026). Panduan isi paket: [README-vkpm.md](README-vkpm.md)
 
 ---
 
@@ -22,25 +23,27 @@ Seluruh artefak dokumen kebutuhan dan pengujian telah disusun terstruktur pada m
 
 ### 1. Dokumen Kebutuhan Perangkat Lunak (SRS & FR)
 Tahap kebutuhan dan spesifikasi teknis sesuai standar ISO/IEC/IEEE 29148:
-- **Software Requirements Specification (SRS v1.0)**:
-  - [Dokumen Sumber SRS (Markdown)](02-kebutuhan-dan-desain/pvpm/sumber/docs/srs.md)
-  - [Dokumen SRS Format Word (.docx)](02-kebutuhan-dan-desain/pvpm/output/srs.docx)
+- **Software Requirements Specification (SRS v2.0, draf)**:
+  - [Dokumen Sumber SRS (Markdown)](02-kebutuhan-dan-desain/vkpm/sumber/srs-vkpm.md)
+  - [Dokumen SRS Format Word (.docx)](02-kebutuhan-dan-desain/vkpm/output/SRS_Verifikasi_Kelayakan_Penerima_Manfaat_v2.0.docx) | [PDF](02-kebutuhan-dan-desain/vkpm/output/SRS_Verifikasi_Kelayakan_Penerima_Manfaat_v2.0.pdf)
 - **Matriks Penelusuran Kebutuhan (Traceability Matrix / RTM)**:
-  - [Penelusuran FR (Markdown)](02-kebutuhan-dan-desain/pvpm/sumber/docs/penelusuran-fr.md)
-  - [Penelusuran FR (.docx)](02-kebutuhan-dan-desain/pvpm/output/penelusuran-fr.docx)
-- **Rincian Kebutuhan Fungsional (FR-PVPM-01 s.d. 12)**:
-  - [Daftar dan Rincian FR Lengkap (Markdown)](02-kebutuhan-dan-desain/pvpm/sumber/docs/klien/fr-lengkap.md)
-  - [FR Lengkap (.docx)](02-kebutuhan-dan-desain/pvpm/output/fr-lengkap.docx)
-  - [Daftar Ringkas Fitur](02-kebutuhan-dan-desain/pvpm/sumber/docs/klien/daftar-fitur.md)
+  - [Penelusuran FR (Markdown)](02-kebutuhan-dan-desain/vkpm/sumber/docs/penelusuran-fr.md)
+  - [Penelusuran FR (.docx)](02-kebutuhan-dan-desain/vkpm/output/penelusuran-fr.docx)
+- **Rincian Kebutuhan Fungsional (FR-VKPM-01 s.d. 12)**:
+  - [Folder FR per fitur](02-kebutuhan-dan-desain/FR/)
+  - [Daftar dan Rincian FR Lengkap (Markdown)](02-kebutuhan-dan-desain/vkpm/sumber/docs/klien/fr-lengkap.md)
+  - [FR Lengkap (.docx)](02-kebutuhan-dan-desain/vkpm/output/fr-lengkap.docx)
+  - [Daftar Ringkas Fitur](02-kebutuhan-dan-desain/vkpm/sumber/docs/klien/daftar-fitur.md)
 - **Use Case & Wireframe**:
-  - [Use Case Lengkap (Markdown)](02-kebutuhan-dan-desain/pvpm/sumber/docs/klien/uc-lengkap.md) | [Word (.docx)](02-kebutuhan-dan-desain/pvpm/output/uc-lengkap.docx)
-  - [Desain UI & Wireframe (Markdown)](02-kebutuhan-dan-desain/pvpm/sumber/docs/klien/ui-mockup.md) | [Word (.docx)](02-kebutuhan-dan-desain/pvpm/output/ui-mockup.docx)
-  - [Diagram Alur & Arsitektur (Mermaid & Image)](02-kebutuhan-dan-desain/pvpm/diagram/)
+  - [Use Case Lengkap (Markdown)](02-kebutuhan-dan-desain/vkpm/sumber/docs/klien/uc-lengkap.md) | [Word (.docx)](02-kebutuhan-dan-desain/vkpm/output/uc-lengkap.docx)
+  - [Desain UI & Wireframe (Markdown)](02-kebutuhan-dan-desain/vkpm/sumber/docs/klien/ui-mockup.md) | [Word (.docx)](02-kebutuhan-dan-desain/vkpm/output/ui-mockup.docx)
+  - [Wireframe (HTML, PNG, SVG)](02-kebutuhan-dan-desain/vkpm/Wireframe/)
+  - [Diagram Alur & Arsitektur (Mermaid & Image)](02-kebutuhan-dan-desain/vkpm/diagram/)
 
 ### 2. Dokumen Inisiasi & Analisis Bisnis (BRS)
-- [Business Requirements Specification (BRS v1.0)](01-inisiasi-dan-perencanaan/pvpm/sumber/brs.md) | [Word (.docx)](01-inisiasi-dan-perencanaan/pvpm/output/brs.docx)
-- [Catatan Wawancara Narasumber BMTZ](01-inisiasi-dan-perencanaan/pvpm/sumber/catatan-wawancara.md) | [Word (.docx)](01-inisiasi-dan-perencanaan/pvpm/output/catatan-wawancara.docx)
-- [Pertanyaan Lanjutan PIC BMTZ](01-inisiasi-dan-perencanaan/pvpm/sumber/pertanyaan-lanjutan-pic.md) | [Word (.docx)](01-inisiasi-dan-perencanaan/pvpm/output/pertanyaan-lanjutan-pic.docx)
+- [Business Requirements Specification (BRS v1.0)](01-inisiasi-dan-perencanaan/vkpm/sumber/brs-vkpm.md) | [Word (.docx)](01-inisiasi-dan-perencanaan/vkpm/output/BRS_VKPM_v1.0.docx)
+- [Catatan Wawancara Narasumber BMTZ (templat, belum ada wawancara tercatat)](01-inisiasi-dan-perencanaan/vkpm/sumber/catatan-wawancara-vkpm.md) | [Word (.docx)](01-inisiasi-dan-perencanaan/vkpm/output/catatan-wawancara-vkpm.docx)
+- [Pertanyaan Lanjutan PIC BMTZ](01-inisiasi-dan-perencanaan/vkpm/sumber/pertanyaan-lanjutan-pic-vkpm.md) | [Word (.docx)](01-inisiasi-dan-perencanaan/vkpm/output/pertanyaan-lanjutan-pic-vkpm.docx)
 
 ### 3. Notulen Rapat & Koordinasi
 Catatan hasil rapat koordinasi dan penjaringan kebutuhan:
@@ -50,7 +53,7 @@ Catatan hasil rapat koordinasi dan penjaringan kebutuhan:
 
 ### 4. Skenario Pengujian (Quality Control)
 Kompilasi skenario uji untuk 12 fitur utama:
-- Folder Skenario Uji: [04-pengujian-dan-penerimaan/Test-Scenario/pvpm/](04-pengujian-dan-penerimaan/Test-Scenario/pvpm/) (TS-PVPM-01 hingga TS-PVPM-12)
+- Folder Skenario Uji: [04-pengujian-dan-penerimaan/Test-Scenario/](04-pengujian-dan-penerimaan/Test-Scenario/) (TS-VKPM-01 hingga TS-VKPM-12)
 
 ---
 

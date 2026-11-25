@@ -1,8 +1,0 @@
-flowchart LR
-  A(["Pengguna meminta akses"]) --> B{"Sudah login?"}
-  B -- "Tidak" --> C["Arahkan ke layar login"]
-  B -- "Ya" --> D{"Peran berhak atas tindakan ini?"}
-  D -- "Ya" --> E["Tampilkan data"]
-  D -- "Tidak" --> F["Tolak dan tampilkan pesan"]
-  E --> G(["Selesai"])
-  F --> G

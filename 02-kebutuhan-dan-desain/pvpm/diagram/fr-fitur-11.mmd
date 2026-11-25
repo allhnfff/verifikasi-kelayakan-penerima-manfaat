@@ -1,6 +1,0 @@
-flowchart LR
-  A(["Modul lain meminta data"]) --> B{"Izin sah?"}
-  B -- "Tidak" --> C["Tolak permintaan"]
-  B -- "Ya" --> D{"Jenis data"}
-  D -- "Penerima layak" --> E["Kirim daftar penerima layak"]
-  D -- "Rekap" --> F["Kirim rekap tanpa identitas"]

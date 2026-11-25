@@ -1,9 +1,0 @@
-flowchart LR
-  A(["Mulai"]) --> B["Buka pemohon berstatus Diajukan"]
-  B --> C["Isi hasil asesmen"]
-  C --> D{"Catatan terisi dan tanggal valid?"}
-  D -- "Tidak" --> E["Tampilkan pesan"]
-  E --> C
-  D -- "Ya" --> F["Simpan hasil asesmen"]
-  F --> G["Status menjadi Diasesmen"]
-  G --> H(["Selesai"])
