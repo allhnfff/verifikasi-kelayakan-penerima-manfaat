@@ -1,8 +1,0 @@
-flowchart LR
-  A(["Pemohon masuk antrean"]) --> B["Bandingkan nama dan alamat"]
-  B --> C{"Ada yang mirip?"}
-  C -- "Ya" --> D["Beri penanda dan simpan daftar"]
-  C -- "Tidak" --> E["Masuk antrean tanpa penanda"]
-  D --> F["Pihak berwenang meninjau"]
-  E --> F
-  F --> G(["Memutuskan"])

@@ -1,8 +1,0 @@
-flowchart LR
-  A(["Buka menu Kelola akun"]) --> B["Isi nama pengguna, kata sandi, peran"]
-  B --> C{"Data valid dan nama unik?"}
-  C -- "Tidak" --> D["Tampilkan pesan galat"]
-  D --> B
-  C -- "Ya" --> E["Simpan akun"]
-  E --> F["Tampil di tabel akun"]
-  F --> G(["Selesai"])

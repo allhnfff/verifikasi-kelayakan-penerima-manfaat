@@ -31,7 +31,7 @@ Belum ada: catatan wawancara terisi dan notulen Kelompok 10 (belum ada pertemuan
 - **[DUGAAN]** belum dikonfirmasi klien. **[DRAF]** bersumber dari dokumen konfirmasi atau lembar pendaftaran, belum final. **[USULAN]** usulan tim. **MENUNGGU DATA** butuh angka dari klien. `(isi)` placeholder.
 
 ## Build ulang
-Persiapan seperti README repo (Git, Node, Pandoc, `npm i -g @mermaid-js/mermaid-cli`). Dari `02-kebutuhan-dan-desain/vkpm`: `bash tools/build.sh`. Mockup SVG, PNG, dan HTML dibuat `python3 tools/export_mockup.py` (butuh Python, Playwright, `pdftocairo`).
+Persiapan (Git, Node, Pandoc, `npm i -g @mermaid-js/mermaid-cli`). Dari `02-kebutuhan-dan-desain/vkpm`: `bash tools/build.sh`. Mockup SVG, PNG, dan HTML dibuat `python3 tools/export_mockup.py` (butuh Python, Playwright, `pdftocairo`).
 
 ## Git
 ```

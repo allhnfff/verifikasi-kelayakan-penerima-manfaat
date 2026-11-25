@@ -1,9 +1,0 @@
-flowchart LR
-  A(["Mulai"]) --> B["Buka pemohon Layak"]
-  B --> C["Isi nominal, tujuan, tanggal"]
-  C --> D{"Nominal dan tujuan valid?"}
-  D -- "Tidak" --> E["Tampilkan pesan"]
-  E --> C
-  D -- "Ya" --> F["Simpan catatan bantuan"]
-  F --> G["Status menjadi Disalurkan"]
-  G --> H(["Selesai"])
