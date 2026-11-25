@@ -1,0 +1,20 @@
+# Office temporary and lock files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node.js
+node_modules/
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

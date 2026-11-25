@@ -27,23 +27,22 @@ Tahap kebutuhan dan spesifikasi teknis sesuai standar ISO/IEC/IEEE 29148:
   - [Dokumen Sumber SRS (Markdown)](02-kebutuhan-dan-desain/vkpm/sumber/srs-vkpm.md)
   - [Dokumen SRS Format Word (.docx)](02-kebutuhan-dan-desain/vkpm/output/SRS_Verifikasi_Kelayakan_Penerima_Manfaat_v2.0.docx) | [PDF](02-kebutuhan-dan-desain/vkpm/output/SRS_Verifikasi_Kelayakan_Penerima_Manfaat_v2.0.pdf)
 - **Matriks Penelusuran Kebutuhan (Traceability Matrix / RTM)**:
-  - [Penelusuran FR (Markdown)](02-kebutuhan-dan-desain/vkpm/sumber/docs/penelusuran-fr.md)
-  - [Penelusuran FR (.docx)](02-kebutuhan-dan-desain/vkpm/output/penelusuran-fr.docx)
+  - [Penelusuran FR (Markdown)](02-kebutuhan-dan-desain/vkpm/sumber/docs/penelusuran-fr.md) | [Word (.docx)](02-kebutuhan-dan-desain/vkpm/output/penelusuran-fr.docx) | [PDF](02-kebutuhan-dan-desain/vkpm/output/penelusuran-fr.pdf)
 - **Rincian Kebutuhan Fungsional (FR-VKPM-01 s.d. 12)**:
   - [Folder FR per fitur](02-kebutuhan-dan-desain/FR/)
-  - [Daftar dan Rincian FR Lengkap (Markdown)](02-kebutuhan-dan-desain/vkpm/sumber/docs/klien/fr-lengkap.md)
-  - [FR Lengkap (.docx)](02-kebutuhan-dan-desain/vkpm/output/fr-lengkap.docx)
-  - [Daftar Ringkas Fitur](02-kebutuhan-dan-desain/vkpm/sumber/docs/klien/daftar-fitur.md)
+  - [Daftar dan Rincian FR Lengkap (Markdown)](02-kebutuhan-dan-desain/vkpm/sumber/docs/klien/fr-lengkap.md) | [Word (.docx)](02-kebutuhan-dan-desain/vkpm/output/fr-lengkap.docx) | [PDF](02-kebutuhan-dan-desain/vkpm/output/fr-lengkap.pdf)
+  - [Rincian FR per Fitur (Markdown)](02-kebutuhan-dan-desain/vkpm/sumber/docs/klien/fr-rinci-fitur.md) | [Word (.docx)](02-kebutuhan-dan-desain/vkpm/output/fr-rinci-fitur.docx) | [PDF](02-kebutuhan-dan-desain/vkpm/output/fr-rinci-fitur.pdf)
+  - [Daftar Ringkas Fitur (Markdown)](02-kebutuhan-dan-desain/vkpm/sumber/docs/klien/daftar-fitur.md) | [Word (.docx)](02-kebutuhan-dan-desain/vkpm/output/daftar-fitur.docx) | [PDF](02-kebutuhan-dan-desain/vkpm/output/daftar-fitur.pdf)
 - **Use Case & Wireframe**:
-  - [Use Case Lengkap (Markdown)](02-kebutuhan-dan-desain/vkpm/sumber/docs/klien/uc-lengkap.md) | [Word (.docx)](02-kebutuhan-dan-desain/vkpm/output/uc-lengkap.docx)
-  - [Desain UI & Wireframe (Markdown)](02-kebutuhan-dan-desain/vkpm/sumber/docs/klien/ui-mockup.md) | [Word (.docx)](02-kebutuhan-dan-desain/vkpm/output/ui-mockup.docx)
+  - [Use Case Lengkap (Markdown)](02-kebutuhan-dan-desain/vkpm/sumber/docs/klien/uc-lengkap.md) | [Word (.docx)](02-kebutuhan-dan-desain/vkpm/output/uc-lengkap.docx) | [PDF](02-kebutuhan-dan-desain/vkpm/output/uc-lengkap.pdf)
+  - [Desain UI & Wireframe (Markdown)](02-kebutuhan-dan-desain/vkpm/sumber/docs/klien/ui-mockup.md) | [Word (.docx)](02-kebutuhan-dan-desain/vkpm/output/ui-mockup.docx) | [PDF](02-kebutuhan-dan-desain/vkpm/output/ui-mockup.pdf)
   - [Wireframe (HTML, PNG, SVG)](02-kebutuhan-dan-desain/vkpm/Wireframe/)
   - [Diagram Alur & Arsitektur (Mermaid & Image)](02-kebutuhan-dan-desain/vkpm/diagram/)
 
 ### 2. Dokumen Inisiasi & Analisis Bisnis (BRS)
-- [Business Requirements Specification (BRS v1.0)](01-inisiasi-dan-perencanaan/vkpm/sumber/brs-vkpm.md) | [Word (.docx)](01-inisiasi-dan-perencanaan/vkpm/output/BRS_VKPM_v1.0.docx)
-- [Catatan Wawancara Narasumber BMTZ (templat, belum ada wawancara tercatat)](01-inisiasi-dan-perencanaan/vkpm/sumber/catatan-wawancara-vkpm.md) | [Word (.docx)](01-inisiasi-dan-perencanaan/vkpm/output/catatan-wawancara-vkpm.docx)
-- [Pertanyaan Lanjutan PIC BMTZ](01-inisiasi-dan-perencanaan/vkpm/sumber/pertanyaan-lanjutan-pic-vkpm.md) | [Word (.docx)](01-inisiasi-dan-perencanaan/vkpm/output/pertanyaan-lanjutan-pic-vkpm.docx)
+- [Business Requirements Specification (BRS v1.0)](01-inisiasi-dan-perencanaan/vkpm/sumber/brs-vkpm.md) | [Word (.docx)](01-inisiasi-dan-perencanaan/vkpm/output/BRS_VKPM_v1.0.docx) | [PDF](01-inisiasi-dan-perencanaan/vkpm/output/BRS_VKPM_v1.0.pdf)
+- [Catatan Wawancara Narasumber BMTZ (templat, belum ada wawancara tercatat)](01-inisiasi-dan-perencanaan/vkpm/sumber/catatan-wawancara-vkpm.md) | [Word (.docx)](01-inisiasi-dan-perencanaan/vkpm/output/catatan-wawancara-vkpm.docx) | [PDF](01-inisiasi-dan-perencanaan/vkpm/output/catatan-wawancara-vkpm.pdf)
+- [Pertanyaan Lanjutan PIC BMTZ](01-inisiasi-dan-perencanaan/vkpm/sumber/pertanyaan-lanjutan-pic-vkpm.md) | [Word (.docx)](01-inisiasi-dan-perencanaan/vkpm/output/pertanyaan-lanjutan-pic-vkpm.docx) | [PDF](01-inisiasi-dan-perencanaan/vkpm/output/pertanyaan-lanjutan-pic-vkpm.pdf)
 
 ### 3. Notulen Rapat & Koordinasi
 Catatan hasil rapat koordinasi dan penjaringan kebutuhan:

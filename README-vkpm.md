@@ -2,7 +2,7 @@
 
 Baitulmal Tazkia. Penulis dokumen analisis: Ahmad Faiz Zakaria (Business Analyst). Kode FR: `FR-VKPM-01` sampai `FR-VKPM-12` (singkatan menunggu konfirmasi PM). Semua data pada contoh dan mockup adalah data sintetis.
 
-Folder ini **ditambahkan** ke repo (gabung folder, jangan ganti). Semua berada di subfolder `vkpm/` atau berkode VKPM, jadi tidak menimpa dokumen Proyek 8 (PVPM) yang lama.
+Semua dokumen Kelompok 10 berada di subfolder `vkpm/` atau berkode `VKPM`. Dokumen Proyek 8 (PVPM) yang lama sudah dihapus dari branch `main` dan diarsipkan pada tag `arsip-pvpm`.
 
 ```
 01-inisiasi-dan-perencanaan/vkpm/
