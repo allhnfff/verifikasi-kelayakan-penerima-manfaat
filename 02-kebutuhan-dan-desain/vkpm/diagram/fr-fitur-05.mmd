@@ -1,0 +1,10 @@
+flowchart TD
+  A(["Mulai"]) --> B["Buka pemohon berstatus Survei selesai"]
+  B --> C["Nilai tiap kriteria versi berlaku"]
+  C --> D["Isi catatan penilai"]
+  D --> E{"Kriteria wajib dinilai dan catatan terisi?"}
+  E -- "Tidak" --> F["Tampilkan pesan"]
+  F --> C
+  E -- "Ya" --> G["Simpan penilaian dengan versi kriteria"]
+  G --> H["Tampilkan ringkasan, bukan keputusan"]
+  H --> I(["Selesai"])

@@ -1,0 +1,16 @@
+flowchart TD
+  A(["Mulai"]) --> B["Pendamping membuka tugas"]
+  B --> C["Isi data kunjungan dan kondisi"]
+  C --> D{"Penerima mengizinkan foto?"}
+  D -- "Ya" --> E["Centang izin dan tambah foto"]
+  D -- "Tidak" --> F["Foto dikosongkan"]
+  E --> G{"Kolom wajib terisi dan foto valid?"}
+  F --> G
+  G -- "Tidak" --> H["Tampilkan pesan"]
+  H --> C
+  G -- "Ya" --> I["Kirim hasil survei"]
+  I --> J{"Petugas: lengkap?"}
+  J -- "Tidak" --> K["Kembalikan dengan catatan"]
+  K --> C
+  J -- "Ya" --> L["Status menjadi Survei selesai"]
+  L --> M(["Selesai"])

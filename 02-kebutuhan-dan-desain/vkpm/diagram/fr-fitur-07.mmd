@@ -1,0 +1,13 @@
+flowchart TD
+  A(["Mulai"]) --> B["Pihak berwenang membuka pemohon berstatus Dinilai"]
+  B --> C["Lihat hasil survei dan penilaian"]
+  C --> D["Pilih putusan, kategori bila layak, dan isi dasar"]
+  D --> E{"Dasar terisi dan kategori valid?"}
+  E -- "Tidak" --> F["Tampilkan pesan"]
+  F --> D
+  E -- "Ya" --> G["Simpan putusan, pemutus, dan waktu"]
+  G --> H{"Putusan layak?"}
+  H -- "Ya" --> I["Status Layak dan tetapkan masa berlaku"]
+  H -- "Tidak" --> J["Status Tidak layak"]
+  I --> K(["Selesai"])
+  J --> K

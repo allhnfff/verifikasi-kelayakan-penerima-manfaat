@@ -1,0 +1,13 @@
+flowchart TD
+  A(["Mulai"]) --> B["Sistem lain memanggil API"]
+  B --> C{"Kredensial sah?"}
+  C -- "Tidak" --> D["Jawab 401 atau 403"]
+  C -- "Ya" --> E{"Jenis data?"}
+  E -- "Status penerima (Kelompok 9)" --> F["Kirim status, tanggal keputusan, masa berlaku"]
+  E -- "Rekap (Kelompok 12)" --> G{"Parameter valid?"}
+  G -- "Tidak" --> H["Jawab 400"]
+  G -- "Ya" --> I["Kirim rekap per asnaf dan wilayah tanpa identitas"]
+  D --> J(["Selesai"])
+  F --> J
+  H --> J
+  I --> J

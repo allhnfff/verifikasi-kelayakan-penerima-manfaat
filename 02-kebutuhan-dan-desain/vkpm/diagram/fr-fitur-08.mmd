@@ -1,0 +1,12 @@
+flowchart TD
+  A(["Mulai"]) --> B["Petugas mencatat keberatan: tanggal, cara terima, alasan"]
+  B --> C{"Kolom wajib terisi?"}
+  C -- "Tidak" --> D["Tampilkan pesan"]
+  D --> B
+  C -- "Ya" --> E["Status menjadi Keberatan diajukan"]
+  E --> F["Pihak berwenang meninjau"]
+  F --> G{"Putusan diubah?"}
+  G -- "Ya" --> H["Buat keputusan baru, lama jadi riwayat"]
+  G -- "Tidak" --> I["Putusan dipertahankan, hasil tinjauan tercatat"]
+  H --> J(["Selesai"])
+  I --> J

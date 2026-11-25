@@ -1,0 +1,15 @@
+%% Status pemohon pada subsistem verifikasi. STATUS: DRAF. Daftar final dikonfirmasi BMTZ.
+%% Status "Diajukan" dan "Dokumen belum lengkap" milik Kelompok 9; subsistem ini mulai dari "Menunggu penugasan".
+stateDiagram-v2
+  [*] --> MenungguPenugasan
+  MenungguPenugasan --> Ditugaskan: Penugasan survei
+  Ditugaskan --> SurveiSelesai: Hasil survei lengkap
+  SurveiSelesai --> Dinilai: Penilaian dan asnaf disimpan
+  Dinilai --> Layak: Pihak berwenang memutuskan layak
+  Dinilai --> TidakLayak: Pihak berwenang memutuskan tidak layak
+  Layak --> KeberatanDiajukan: Keberatan dicatat
+  TidakLayak --> KeberatanDiajukan: Keberatan dicatat
+  KeberatanDiajukan --> Layak: Putusan layak
+  KeberatanDiajukan --> TidakLayak: Putusan tidak layak
+  Layak --> PerluVerifikasiUlang: Masa berlaku habis
+  PerluVerifikasiUlang --> Ditugaskan: Survei ulang ditugaskan

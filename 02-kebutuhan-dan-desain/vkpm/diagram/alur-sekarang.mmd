@@ -1,0 +1,34 @@
+%% Alur SEKARANG (as-is) verifikasi kelayakan penerima manfaat (Kelompok 10).
+%% SUMBER: lembar pendaftaran Kelompok 10, workbook K8, Berita Acara BMT-KKS-001. Nama peran dan urutan rinci masih DUGAAN.
+%% ID task (T-xx) dipakai di RTM. Padanan BPMN 2.0 ada di img/proses-as-is-bpmn.png.
+flowchart TD
+  subgraph L1["Pemohon / penerima"]
+    T06["T-06 Menerima keputusan dari BMTZ"]
+  end
+
+  subgraph L2["Petugas verifikasi (nama peran belum dikonfirmasi)"]
+    T01["T-01 Menugaskan survei ke pendamping"]
+    T03["T-03 Memeriksa kelengkapan hasil survei"]
+    T04["T-04 Menilai menurut kriteria tertulis dan menggolongkan asnaf"]
+    T08["T-08 Menetapkan masa berlaku dan jadwal verifikasi ulang"]
+  end
+
+  subgraph L3["Pendamping (belum dikonfirmasi)"]
+    T02["T-02 Mengunjungi dan mencatat hasil survei di kertas"]
+  end
+
+  subgraph L4["Pihak berwenang BMTZ (belum dikonfirmasi)"]
+    T05{"T-05 Layak?"}
+    T07["T-07 Meninjau keberatan"]
+  end
+
+  A(["Pemohon terdata dari Kelompok 9"]) --> T01 --> T02 --> T03 --> T04 --> T05
+  T05 -- "Layak" --> T06
+  T05 -- "Tidak layak" --> T06
+  T06 --> K{"Keberatan?"}
+  K -- "Ya" --> T07 --> T08
+  K -- "Tidak" --> T08
+  T08 --> Z(["Selesai"])
+
+  classDef manual stroke-dasharray: 5 5
+  class T02,T06 manual

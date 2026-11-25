@@ -1,0 +1,12 @@
+flowchart TD
+  A(["Mulai"]) --> B["Keputusan Layak disimpan"]
+  B --> C["Hitung tanggal berakhir dari lama berlaku"]
+  C --> D["Pantau tanggal setiap hari"]
+  D --> E{"Dalam masa peringatan?"}
+  E -- "Ya" --> F["Tampil di daftar jatuh tempo"]
+  F --> G["Petugas menugaskan survei ulang"]
+  E -- "Tidak" --> D
+  D --> H{"Tanggal berakhir terlewati tanpa verifikasi ulang?"}
+  H -- "Ya" --> I["Status Perlu verifikasi ulang"]
+  I --> G
+  G --> J(["Selesai"])
