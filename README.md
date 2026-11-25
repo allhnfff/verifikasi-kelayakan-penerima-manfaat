@@ -23,24 +23,24 @@ Seluruh artefak dokumen kebutuhan dan pengujian telah disusun terstruktur pada m
 ### 1. Dokumen Kebutuhan Perangkat Lunak (SRS & FR)
 Tahap kebutuhan dan spesifikasi teknis sesuai standar ISO/IEC/IEEE 29148:
 - **Software Requirements Specification (SRS v1.0)**:
-  - [Dokumen Sumber SRS (Markdown)](02-kebutuhan-dan-desain/sumber/docs/srs.md)
-  - [Dokumen SRS Format Word (.docx)](02-kebutuhan-dan-desain/output/srs.docx)
+  - [Dokumen Sumber SRS (Markdown)](02-kebutuhan-dan-desain/pvpm/sumber/docs/srs.md)
+  - [Dokumen SRS Format Word (.docx)](02-kebutuhan-dan-desain/pvpm/output/srs.docx)
 - **Matriks Penelusuran Kebutuhan (Traceability Matrix / RTM)**:
-  - [Penelusuran FR (Markdown)](02-kebutuhan-dan-desain/sumber/docs/penelusuran-fr.md)
-  - [Penelusuran FR (.docx)](02-kebutuhan-dan-desain/output/penelusuran-fr.docx)
+  - [Penelusuran FR (Markdown)](02-kebutuhan-dan-desain/pvpm/sumber/docs/penelusuran-fr.md)
+  - [Penelusuran FR (.docx)](02-kebutuhan-dan-desain/pvpm/output/penelusuran-fr.docx)
 - **Rincian Kebutuhan Fungsional (FR-PVPM-01 s.d. 12)**:
-  - [Daftar dan Rincian FR Lengkap (Markdown)](02-kebutuhan-dan-desain/sumber/docs/klien/fr-lengkap.md)
-  - [FR Lengkap (.docx)](02-kebutuhan-dan-desain/output/fr-lengkap.docx)
-  - [Daftar Ringkas Fitur](02-kebutuhan-dan-desain/sumber/docs/klien/daftar-fitur.md)
+  - [Daftar dan Rincian FR Lengkap (Markdown)](02-kebutuhan-dan-desain/pvpm/sumber/docs/klien/fr-lengkap.md)
+  - [FR Lengkap (.docx)](02-kebutuhan-dan-desain/pvpm/output/fr-lengkap.docx)
+  - [Daftar Ringkas Fitur](02-kebutuhan-dan-desain/pvpm/sumber/docs/klien/daftar-fitur.md)
 - **Use Case & Wireframe**:
-  - [Use Case Lengkap (Markdown)](02-kebutuhan-dan-desain/sumber/docs/klien/uc-lengkap.md) | [Word (.docx)](02-kebutuhan-dan-desain/output/uc-lengkap.docx)
-  - [Desain UI & Wireframe (Markdown)](02-kebutuhan-dan-desain/sumber/docs/klien/ui-mockup.md) | [Word (.docx)](02-kebutuhan-dan-desain/output/ui-mockup.docx)
-  - [Diagram Alur & Arsitektur (Mermaid & Image)](02-kebutuhan-dan-desain/diagram/)
+  - [Use Case Lengkap (Markdown)](02-kebutuhan-dan-desain/pvpm/sumber/docs/klien/uc-lengkap.md) | [Word (.docx)](02-kebutuhan-dan-desain/pvpm/output/uc-lengkap.docx)
+  - [Desain UI & Wireframe (Markdown)](02-kebutuhan-dan-desain/pvpm/sumber/docs/klien/ui-mockup.md) | [Word (.docx)](02-kebutuhan-dan-desain/pvpm/output/ui-mockup.docx)
+  - [Diagram Alur & Arsitektur (Mermaid & Image)](02-kebutuhan-dan-desain/pvpm/diagram/)
 
 ### 2. Dokumen Inisiasi & Analisis Bisnis (BRS)
-- [Business Requirements Specification (BRS v1.0)](01-inisiasi-dan-perencanaan/sumber/brs.md) | [Word (.docx)](01-inisiasi-dan-perencanaan/output/brs.docx)
-- [Catatan Wawancara Narasumber BMTZ](01-inisiasi-dan-perencanaan/sumber/catatan-wawancara.md) | [Word (.docx)](01-inisiasi-dan-perencanaan/output/catatan-wawancara.docx)
-- [Pertanyaan Lanjutan PIC BMTZ](01-inisiasi-dan-perencanaan/sumber/pertanyaan-lanjutan-pic.md) | [Word (.docx)](01-inisiasi-dan-perencanaan/output/pertanyaan-lanjutan-pic.docx)
+- [Business Requirements Specification (BRS v1.0)](01-inisiasi-dan-perencanaan/pvpm/sumber/brs.md) | [Word (.docx)](01-inisiasi-dan-perencanaan/pvpm/output/brs.docx)
+- [Catatan Wawancara Narasumber BMTZ](01-inisiasi-dan-perencanaan/pvpm/sumber/catatan-wawancara.md) | [Word (.docx)](01-inisiasi-dan-perencanaan/pvpm/output/catatan-wawancara.docx)
+- [Pertanyaan Lanjutan PIC BMTZ](01-inisiasi-dan-perencanaan/pvpm/sumber/pertanyaan-lanjutan-pic.md) | [Word (.docx)](01-inisiasi-dan-perencanaan/pvpm/output/pertanyaan-lanjutan-pic.docx)
 
 ### 3. Notulen Rapat & Koordinasi
 Catatan hasil rapat koordinasi dan penjaringan kebutuhan:
@@ -50,7 +50,7 @@ Catatan hasil rapat koordinasi dan penjaringan kebutuhan:
 
 ### 4. Skenario Pengujian (Quality Control)
 Kompilasi skenario uji untuk 12 fitur utama:
-- Folder Skenario Uji: [04-pengujian-dan-penerimaan/Test-Scenario/](04-pengujian-dan-penerimaan/Test-Scenario/) (TS-PVPM-01 hingga TS-PVPM-12)
+- Folder Skenario Uji: [04-pengujian-dan-penerimaan/Test-Scenario/pvpm/](04-pengujian-dan-penerimaan/Test-Scenario/pvpm/) (TS-PVPM-01 hingga TS-PVPM-12)
 
 ---
 
