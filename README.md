@@ -1,19 +1,19 @@
 # Sistem Pendataan dan Verifikasi Penerima Manfaat · Baitulmal Tazkia (BMTZ)
 
-Repositori dokumentasi resmi proyek sistem pendataan dan verifikasi penerima manfaat untuk Baitulmal Tazkia (BMTZ) — **Proyek 8 (Kelompok 7)**.
+Repositori dokumentasi resmi proyek sistem pendataan dan verifikasi penerima manfaat untuk Baitulmal Tazkia (BMTZ) — **Proyek 8 (Kelompok 10)**.
 
-Sistem ini dikembangkan untuk mendigitalkan pencatatan data calon penerima manfaat, pengelolaan dokumen pendukung, perekaman hasil asesmen lapangan, penetapan kelayakan/asnaf, pencatatan nominal bantuan, dokumentasi kuitansi penyaluran, serta pelaporan dan rekapitulasi data secara terintegrasi.
+Setelah Berita Acara BMT-KKS-001 (12 November 2026), modul ini dibagi menjadi Kelompok 9 (Pendataan Penerima Manfaat) dan Kelompok 10 (Verifikasi Kelayakan Penerima Manfaat). Dokumen di repositori ini mencakup lingkup **Kelompok 10**: penugasan survei menurut wilayah pendampingan, pencatatan hasil survei beserta foto (dengan izin) termasuk saat tanpa koneksi, penilaian menurut kriteria tertulis, penggolongan delapan asnaf, keputusan kelayakan beserta pemutus dan dasarnya, pencatatan keberatan, masa berlaku status dan verifikasi ulang, serta layanan data untuk Kelompok 9 dan Kelompok 12.
 
 ---
 
 ## Ringkasan Proyek & Penilaian
 
 - **Proyek**: Proyek 8 — Pendataan dan Verifikasi Penerima Manfaat (Modul Penyaluran dan Donatur)
-- **Kelompok**: 7
+- **Kelompok**: 10
 - **Standar Dokumentasi**: ISO/IEC/IEEE 29148:2018 (Systems and software engineering — Life cycle processes — Requirements engineering)
 - **Dosen Pembimbing**: Pak Andi
 - **Penanggung Jawab Dokumentasi (Technical Writer)**: Muhamad Muslim Al Hanif
-- **Cakupan dokumen terkini**: Kelompok 10 — Verifikasi Kelayakan Penerima Manfaat (setelah Berita Acara BMT-KKS-001, 12 November 2026). Panduan isi paket: [README-vkpm.md](README-vkpm.md)
+- **Cakupan dokumen terkini**: Kelompok 10 — Verifikasi Kelayakan Penerima Manfaat. Panduan isi paket: [README-vkpm.md](README-vkpm.md)
 
 ---
 
@@ -69,7 +69,7 @@ Kompilasi skenario uji untuk 12 fitur utama:
 
 ---
 
-## Tim Pengembang (Kelompok 7)
+## Tim Pengembang (Kelompok 10)
 
 | Nama | Peran | Tanggung Jawab Utama |
 | --- | --- | --- |
