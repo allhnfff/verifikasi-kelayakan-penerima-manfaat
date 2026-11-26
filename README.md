@@ -70,14 +70,14 @@ Kompilasi skenario uji untuk 12 fitur utama:
 
 ## Tim Pengembang (Kelompok 10)
 
-| Nama | Peran | Tanggung Jawab Utama |
-| --- | --- | --- |
-| **Rizka Sugiarto** | Project Manager | Perencanaan jadwal, alokasi sumber daya, koordinasi tim dan narasumber |
-| **Tiara** | Software Analyst | Analisis pemodelan sistem, pemetaan proses bisnis, dan arsitektur data |
-| **Ican** | DevOps | Konfigurasi repositori, otomasi build, dan kesiapan infrastruktur |
-| **Apiad** | Developer 2 | Pengembangan modul dan integrasi teknis sistem |
-| **Ridho** | Business Analyst | Penjaringan kebutuhan pengguna dan validasi proses bisnis |
-| **Muhamad Muslim Al Hanif** | Technical Writer | Penyusunan, standarisasi, keterbacaan, dan pemeliharaan dokumentasi teknis |
-| **Rizki** | Quality Control | Perancangan skenario pengujian dan verifikasi kesesuaian fitur |
+| NIM | Nama | Peran | Tanggung Jawab Utama |
+| :--- | --- | --- | --- |
+| 241572010013 | **Rizka Sugiarto** | Project Manager | Perencanaan jadwal, alokasi sumber daya, koordinasi tim dan narasumber |
+| 241572010005 | **Mutiara Adinda** | Software Analyst | Analisis pemodelan sistem, pemetaan proses bisnis, dan arsitektur data |
+| 241572010024 | **Muhammad Ichsan Junaedi** | DevOps | Konfigurasi repositori, otomasi build, dan kesiapan infrastruktur |
+| 251572010015 | **Apiat Abiansyah** | Developer 2 | Pengembangan modul dan integrasi teknis sistem |
+| 251572010004 | **Ahmad Faiz Zakaria** | Business Analyst | Penjaringan kebutuhan pengguna dan validasi proses bisnis |
+| 251572010006 | **Muhamad Muslim Al Hanif** | Technical Writer | Penyusunan, standarisasi, keterbacaan, dan pemeliharaan dokumentasi teknis |
+| 251572010028 | **Muhammad Rizqy Nur Ramadhani** | Quality Control | Perancangan skenario pengujian dan verifikasi kesesuaian fitur |
 
 **Dosen Pembimbing**: Pak Andi
