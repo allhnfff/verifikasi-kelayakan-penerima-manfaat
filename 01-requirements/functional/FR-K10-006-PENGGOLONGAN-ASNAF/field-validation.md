@@ -1,4 +1,4 @@
-# Field Validation FR-K8-015 Penggolongan menurut delapan asnaf
+# Field Validation FR-K10-006 Penggolongan menurut delapan asnaf
 
 Status: DRAF. Panjang, rentang, dan format di bawah adalah usulan tim yang menunggu persetujuan BMTZ. Dokumen ini mendeskripsikan masukan pengguna di layar, bukan skema basis data.
 
@@ -16,7 +16,7 @@ Layar: **Penggolongan delapan asnaf** ([ui-mockup/penggolongan-asnaf.png](ui-moc
 
 | Data | Sumber | Aturan |
 |---|---|---|
-| Nama calon penerima dan ringkasan penilaian | FR-K8-014 (penilaian kelayakan) | Tidak dapat diubah di layar ini |
+| Nama calon penerima dan ringkasan penilaian | FR-K10-005 (penilaian kelayakan) | Tidak dapat diubah di layar ini |
 
 ## Aturan antar-field dan aturan bisnis
 

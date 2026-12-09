@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_FRVKPM06" targetNamespace="http://bmtz.example/bpmn/fr-vkpm-06">
   <bpmn:collaboration id="Collaboration_FRVKPM06">
-    <bpmn:participant id="Participant_Asnaf" name="FR-K8-015 Penggolongan menurut delapan asnaf" processRef="Process_FRVKPM06" />
+    <bpmn:participant id="Participant_Asnaf" name="FR-K10-006 Penggolongan menurut delapan asnaf" processRef="Process_FRVKPM06" />
   </bpmn:collaboration>
   <bpmn:process id="Process_FRVKPM06" isExecutable="false">
     <bpmn:documentation>Draf. Diturunkan dari UC-06 dan FR-VKPM-06 (SRS Kelompok 10 v2.0). Alur masih dugaan sampai dikonfirmasi BMTZ.</bpmn:documentation>

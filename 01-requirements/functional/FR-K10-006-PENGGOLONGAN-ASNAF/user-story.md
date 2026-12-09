@@ -1,6 +1,6 @@
-# FR-K8-015 Penggolongan menurut delapan asnaf
+# FR-K10-006 Penggolongan menurut delapan asnaf
 
-Status: DRAF. Kelompok 10, Verifikasi Kelayakan Penerima Manfaat (klaster K8). Nomor melanjutkan Kelompok 9 (FR-K8-001 sampai 009). Di SRS v2.0 fitur ini bernama FR-VKPM-06.
+Status: DRAF. Kelompok 10, Verifikasi Kelayakan Penerima Manfaat. Di SRS v2.0 fitur ini bernama FR-VKPM-06.
 
 | Atribut | Isi |
 |---|---|
@@ -8,7 +8,7 @@ Status: DRAF. Kelompok 10, Verifikasi Kelayakan Penerima Manfaat (klaster K8). N
 | Aktor | Petugas verifikasi (pelaku utama) |
 | Sumber | Lembar pendaftaran Kelompok 10 (delapan asnaf untuk dana zakat) |
 | Task proses | T-04 Menilai kelayakan dan menggolongkan asnaf |
-| Bergantung pada | Penilaian kelayakan menurut kriteria sudah disimpan (FR-K8-014, di SRS v2.0: FR-VKPM-05); daftar asnaf resmi yang dipakai BMTZ |
+| Bergantung pada | Penilaian kelayakan menurut kriteria sudah disimpan (FR-K10-005, di SRS v2.0: FR-VKPM-05); daftar asnaf resmi yang dipakai BMTZ |
 
 ## User story
 
@@ -18,7 +18,7 @@ Status: DRAF. Kelompok 10, Verifikasi Kelayakan Penerima Manfaat (klaster K8). N
 
 ## Alur
 
-- **Prakondisi:** petugas verifikasi sudah login; penilaian kelayakan pemohon (FR-K8-014) sudah disimpan.
+- **Prakondisi:** petugas verifikasi sudah login; penilaian kelayakan pemohon (FR-K10-005) sudah disimpan.
 - **Alur utama:**
   1. Petugas membuka bagian penggolongan asnaf pada pemohon yang sudah dinilai.
   2. Petugas memilih sumber dana (`Zakat`).
@@ -28,7 +28,7 @@ Status: DRAF. Kelompok 10, Verifikasi Kelayakan Penerima Manfaat (klaster K8). N
   - Sumber dana dipilih `Infak` atau `Sedekah`: golongan asnaf dan dasar penggolongan tidak wajib diisi; sistem langsung menerima dan mengubah status menjadi "Dinilai".
 - **Alur kegagalan:**
   - Sumber dana `Zakat` tetapi golongan asnaf belum dipilih atau dasar penggolongan kosong: sistem menolak penyimpanan dan menampilkan pesan galat (pesan ada di `field-validation.md`).
-- **Pascakondisi:** penggolongan tersimpan dan status pemohon menjadi "Dinilai", siap diputuskan kelayakannya oleh pihak berwenang (FR-K8-016).
+- **Pascakondisi:** penggolongan tersimpan dan status pemohon menjadi "Dinilai", siap diputuskan kelayakannya oleh pihak berwenang (FR-K10-007).
 
 Diagram alur: [bpmn.xml](bpmn.xml).
 
@@ -52,4 +52,4 @@ Rincian field dan aturannya ada di [field-validation.md](field-validation.md).
 - Daftar asnaf yang dipakai BMTZ (termasuk kemungkinan penyesuaian istilah atau apakah seluruh delapan asnaf aktif) menunggu konfirmasi resmi BMTZ; sementara mengacu pada ketentuan delapan asnaf (UU No. 23 Tahun 2011).
 - Seluruh alur di atas masih **dugaan** sampai dikonfirmasi BMTZ. Mockup adalah wireframe usulan dengan data fiktif.
 
-Skenario pengujian: `02-testing/functional/FR-VKPM-06-Penggolongan-Asnaf/test-scenario.md`.
+Skenario pengujian: `02-testing/functional/FR-K10-006-PENGGOLONGAN-ASNAF/test-scenario.md`.
