@@ -53,4 +53,4 @@ Rincian field dan aturannya ada di [field-validation.md](field-validation.md).
 - Batas panjang maksimum catatan penilai dan apakah ringkasan tampil langsung saat mengisi atau setelah disimpan menunggu konfirmasi tim/BMTZ.
 - Seluruh alur di atas masih **dugaan** sampai dikonfirmasi BMTZ. Mockup adalah wireframe usulan dengan data fiktif.
 
-Skenario pengujian: `02-testing/functional/FR-K8-014-PENILAIAN-KRITERIA/test-scenario.md`.
+Skenario pengujian: `02-testing/functional/FR-VKPM-05-Penilaian-Kriteria/test-scenario.md`.

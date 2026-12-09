@@ -55,4 +55,4 @@ Rincian field dan aturannya ada di [field-validation.md](field-validation.md).
 - Daftar kriteria kelayakan tertulis resmi dari BMTZ masih menunggu konfirmasi; pengembangan awal memakai data contoh.
 - Seluruh alur di atas masih **dugaan** sampai dikonfirmasi BMTZ. Mockup adalah wireframe usulan dengan data fiktif.
 
-Skenario pengujian: `02-testing/functional/FR-K8-013-KELOLA-KRITERIA/test-scenario.md`.
+Skenario pengujian: `02-testing/functional/FR-VKPM-04-Kelola-Kriteria/test-scenario.md`.
