@@ -92,7 +92,7 @@ Penomoran FR berurutan dalam satu klaster (K8) dan melanjutkan Kelompok 9, yang 
 | FR-VKPM-03 | FR-K8-012 | Pencatatan hasil survei tanpa koneksi dan sinkronisasi | Ahmad Faiz Zakaria | Menyusul |
 | FR-VKPM-04 | FR-K8-013 | Pengelolaan kriteria kelayakan tertulis | Muhamad Muslim Al Hanif | Draf |
 | FR-VKPM-05 | FR-K8-014 | Penilaian kelayakan menurut kriteria | Muhamad Muslim Al Hanif | Draf |
-| FR-VKPM-06 | FR-K8-015 | Penggolongan menurut delapan asnaf | Muhamad Muslim Al Hanif | Menyusul |
+| FR-VKPM-06 | FR-K8-015 | Penggolongan menurut delapan asnaf | Muhamad Muslim Al Hanif | Draf |
 | FR-VKPM-07 | FR-K8-016 | Keputusan kelayakan beserta pemutus dan dasar | Muhammad Rizqy Nur Ramadhani | Menyusul |
 | FR-VKPM-08 | FR-K8-017 | Pencatatan keberatan atas keputusan | Muhammad Rizqy Nur Ramadhani | Menyusul |
 | FR-VKPM-09 | FR-K8-018 | Masa berlaku status kelayakan dan verifikasi ulang | Muhammad Rizqy Nur Ramadhani | Menyusul |
